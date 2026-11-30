@@ -215,5 +215,12 @@
   "audits": 0,
   "checkout_started": 0,
   "guide_views": {}
+ },
+ {
+  "date": "2026-11-30",
+  "boot_id": "3b431cfa",
+  "audits": 0,
+  "checkout_started": 0,
+  "guide_views": {}
  }
 ]
