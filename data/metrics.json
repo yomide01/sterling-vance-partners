@@ -222,5 +222,12 @@
   "audits": 0,
   "checkout_started": 0,
   "guide_views": {}
+ },
+ {
+  "date": "2026-12-01",
+  "boot_id": "90909a12",
+  "audits": 0,
+  "checkout_started": 0,
+  "guide_views": {}
  }
 ]
