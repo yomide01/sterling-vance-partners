@@ -285,5 +285,12 @@
   "audits": 0,
   "checkout_started": 0,
   "guide_views": {}
+ },
+ {
+  "date": "2026-12-11",
+  "boot_id": "42bdef12",
+  "audits": 0,
+  "checkout_started": 0,
+  "guide_views": {}
  }
 ]
